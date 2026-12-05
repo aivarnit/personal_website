@@ -147,13 +147,16 @@ p {
   font-weight: 400;
   letter-spacing: -.01em;
   color: var(--text);
+}
+
+.site-header .wordmark {
   opacity: 0;
   pointer-events: none;
   transition: opacity .2s ease;
 }
 
 .site-header.show-wordmark .wordmark,
-.wordmark:focus-visible {
+.site-header .wordmark:focus-visible {
   opacity: 1;
   pointer-events: auto;
 }
@@ -324,7 +327,7 @@ h2 {
 .section-header {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 40px;
   margin-bottom: 44px;
 }
