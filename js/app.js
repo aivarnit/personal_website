@@ -1,4 +1,4 @@
-import { profile, biography, education, career, experience, certifications, skills, projects } from './data.js?v=9';
+import { profile, biography, education, career, experience, certifications, skills, projects } from './data.js?v=11';
 import { createModal } from './modal.js';
 import { initializeMotion } from './motion.js?v=8';
 import { createResumeViewer } from './resume.js?v=3';

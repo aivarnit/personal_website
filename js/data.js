@@ -12,10 +12,10 @@ export const profile = {
 // Source: assets/resume_general.pdf. Keep dates and qualifications factual.
 export const biography = {
   hero: 'Systems Engineer at Thrive NextGen working on enterprise cloud, identity, and networking. On the software side, I build projects in Python, C++, robotics, and self-hosted AI.',
-  lead: 'I connect software development with the environments software runs in.',
+  lead: 'I studied computer science at Fordham and have spent the last few years working in systems engineering at Thrive NextGen.',
   paragraphs: [
-    'I earned a Bachelor of Science in Computer Science from Fordham University and progressed through three technical roles at Thrive NextGen. My systems engineering work spans cloud infrastructure, identity, networking, and incident resolution across enterprise environments.',
-    'Alongside that work, I build software: a Python and OpenCV tracking application for TurtleBot3, a C++ and Qt N-Queens solver, and a self-hosted LLM inference environment with REST APIs. I’m bringing this combination of software development and practical systems experience into Software Engineering opportunities.',
+    'Most of my day job is troubleshooting production issues across cloud infrastructure, identity, and enterprise networking. Working directly on the infrastructure side has made me much more comfortable digging into how systems behave when things go wrong.',
+    'Outside of work, I spend time building software and running my own homelab, including ROS robotics in Python, a C++/Qt N-Queens visualizer, and a self-hosted local LLM setup. Next, I want to focus more directly on software engineering roles.',
   ],
 };
 
