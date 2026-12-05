@@ -61,7 +61,7 @@ function profileAction(key, className = '', label = labels[key]) {
   return action;
 }
 
-document.querySelector('[data-profile-link="resume"]').append(profileAction('resume', 'button', 'Resume PDF'));
+document.querySelector('[data-profile-link="resume"]').append(profileAction('resume', 'button primary', 'Resume PDF'));
 for (const key of ['github', 'linkedin', 'email']) {
   document.querySelector('[data-social-links]').append(profileAction(key, '', `${labels[key]} ↗`));
 }
