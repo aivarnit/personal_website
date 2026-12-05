@@ -7,11 +7,10 @@ export function initializeMotion() {
     node.style.setProperty('--reveal-delay', `${delay}ms`);
     items.add(node);
   }
-  // Project cards stay static: focus return must never replay a reveal on them.
-  // Observe individual elements in the remaining sections.
-  document.querySelectorAll('.section-label, .section-heading, .about-layout > *, .education, .subheading, .gallery-heading, .contact-layout > *').forEach(node => add(node));
-  document.querySelectorAll('.principles, .skills-grid, #experience-list, .certification-grid').forEach(group => {
-    [...group.children].forEach((node, index) => add(node, (index % 3) * 65));
+  // Project items stay static so modal focus return never replays a reveal.
+  document.querySelectorAll('.section-header, .editorial-split > *, .background-aside, .work-group-head, .contact-layout > *').forEach(node => add(node));
+  document.querySelectorAll('.skills-spec, #experience-list').forEach(group => {
+    [...group.children].forEach((node, index) => add(node, Math.min(index, 4) * 55));
   });
   let observer;
   function applyPreference() {
@@ -34,7 +33,6 @@ export function initializeMotion() {
   }
   applyPreference();
   preference.addEventListener('change', applyPreference);
-  // Focus and anchor navigation should expose content immediately.
   document.addEventListener('focusin', event => {
     const item = event.target.closest('.reveal-item');
     item?.classList.add('is-visible');
