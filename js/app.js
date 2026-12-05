@@ -1,4 +1,4 @@
-import { profile, biography, education, career, experience, certifications, skills, projects } from './data.js';
+import { profile, biography, education, career, experience, certifications, skills, projects } from './data.js?v=9';
 import { createModal } from './modal.js';
 import { initializeMotion } from './motion.js?v=8';
 import { createResumeViewer } from './resume.js?v=3';
@@ -337,8 +337,10 @@ matchMedia('(min-width: 641px)').addEventListener('change', () => closeMenu());
 
 const header = document.querySelector('#site-header');
 const hero = document.querySelector('#home');
+const heroTitle = document.querySelector('#hero-title');
 function updateNavigation() {
   header.classList.toggle('is-scrolled', hero.getBoundingClientRect().bottom <= header.offsetHeight);
+  header.classList.toggle('show-wordmark', heroTitle.getBoundingClientRect().bottom <= header.offsetHeight);
   let current = null;
   for (const section of document.querySelectorAll('main > section[id]')) {
     if (section.getBoundingClientRect().top <= header.offsetHeight + 120) current = section.id;

@@ -147,6 +147,15 @@ p {
   font-weight: 400;
   letter-spacing: -.01em;
   color: var(--text);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease;
+}
+
+.site-header.show-wordmark .wordmark,
+.wordmark:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .nav-links {

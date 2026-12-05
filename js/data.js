@@ -11,7 +11,7 @@ export const profile = {
 
 // Source: assets/resume_general.pdf. Keep dates and qualifications factual.
 export const biography = {
-  hero: 'Building software with a systems perspective. Computer science foundations, professional cloud and infrastructure experience, and hands-on work in robotics and local AI.',
+  hero: 'Systems Engineer at Thrive NextGen working on enterprise cloud, identity, and networking. On the software side, I build projects in Python, C++, robotics, and self-hosted AI.',
   lead: 'I connect software development with the environments software runs in.',
   paragraphs: [
     'I earned a Bachelor of Science in Computer Science from Fordham University and progressed through three technical roles at Thrive NextGen. My systems engineering work spans cloud infrastructure, identity, networking, and incident resolution across enterprise environments.',
